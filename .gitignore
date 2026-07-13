@@ -1,0 +1,13 @@
+# Frontend artifacts
+finSky/node_modules/
+finSky/dist/
+finSky/dist-ssr/
+finSky/.vite/
+
+# Backend artifacts
+finsky-backend/target/
+finsky-backend/apache-maven-3.9.6/
+
+# General
+*.log
+.DS_Store
